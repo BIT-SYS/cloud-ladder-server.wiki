@@ -1,0 +1,5 @@
+- Please store your model files in the `models` directory and refactor the necessary code to invoke the model into a short script in `model_driver`.
+- The HTTP API calls are in `main.py`
+- git submodules are recommended
+- please **DO NOT** upload large model checkpoints into this repository, you can use netdisks to store the checkpoints
+    - in order not to upload model checkpoints, `gitignore` file are highly recommended
